@@ -35,7 +35,7 @@ namespace ConsoleApp1
             int countNoCorrectlyCards = 0; // все карт
             do
             {
-                Console.Write("Введите ваши карты (через пробел): ");
+                Console.Write("Введите ваши карты для игры (через пробел): ");
                 userCards = Convert.ToString(Console.ReadLine());
                 sortCards = userCards.Split(" ").ToList();
                 foreach (var i in sortCards)
