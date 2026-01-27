@@ -30,7 +30,7 @@ do
     {
         if (card.IsRight()==true) break;
     }  
-    Console.WriteLine("Хотите продолжить?\nВыберите цифру:\n1)Да\n2)Нет");
+    Console.WriteLine("Хотите продолжить?\nВыберите цифру:\n1)Да\n2)Нет Игра окончена ");
     playOrNo = Convert.ToInt32(Console.ReadLine()) == 1 ? true : false;
 } 
 while (playOrNo);
